@@ -865,7 +865,7 @@
 
   [feature = 'shop'] {
     [shop != 'mall'][shop != 'massage'][zoom >= 17],
-    [shop = 'supermarket'][zoom >= 16],
+    [shop = 'supermarket'][zoom >= 5],
     [shop = 'department_store'][zoom >= 16] {
       marker-clip: false;
       marker-fill: @shop-icon;
@@ -881,7 +881,7 @@
       marker-line-width: 0;
     }
 
-    [shop = 'supermarket'][zoom >= 16] {
+    [shop = 'supermarket'][zoom >= 5] {
       marker-file: url('symbols/shop/supermarket.svg');
     }
 
@@ -948,8 +948,9 @@
       marker-file: url('symbols/shop/computer.svg');
     }
 
-    [shop = 'convenience'][zoom >= 18] {
+    [shop = 'convenience'][zoom >= 5] {
       marker-file: url('symbols/shop/convenience.svg');
+      text-name: "[name]";
     }
 
     [shop = 'chocolate'][zoom >= 18],
@@ -1014,7 +1015,7 @@
 
     [shop = 'greengrocer'],
     [shop = 'farm'] {
-      [zoom >= 18] {
+      [zoom >= 5] {
         marker-file: url('symbols/shop/greengrocer.svg');
       }
     }
@@ -1137,8 +1138,9 @@
 
     [shop = 'kiosk'],
     [shop = 'newsagent'] {
-      [zoom >= 18] {
+      [zoom >= 5] {
         marker-file: url('symbols/shop/newsagent.svg');
+        text-name: "[name]";
       }
     }
 
@@ -2702,7 +2704,7 @@
 
   [feature = 'shop_supermarket'],
   [feature = 'shop_department_store'] {
-    [zoom >= 16] {
+    [zoom >= 5] {
       text-name: "[name]";
       text-size: @standard-font-size;
       text-wrap-width: @standard-wrap-width;
